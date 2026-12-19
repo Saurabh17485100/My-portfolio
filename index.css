@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+
+
+    background: radial-gradient(circle at 75% 50%,
+            #9A2C97 0%,
+            #742275 20%,
+            #521B50 40%,
+            #38023D 60%,
+            #14001B 100%);
+
+}
+
+#nav {
+    background-color: #fff;
+}
+
+button {
+    background-color: #40194A;
+}
+
+#nav button {
+    background-color: #40194A;
+    color: white;
+
+
+}
+
+.logo {
+    background: linear-gradient(90deg, #FF4FD8, #C94BFF, #8A2BE2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+
+
+#about {
+    background: linear-gradient(90deg, #FFD700, #FFC107, #FF9800);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+hr {
+    background: linear-gradient(90deg, #FFD700, #FFC107, #FF9800);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 900;
+
+}
+
+#skills {
+    background: linear-gradient(90deg, #FFD700, #FFC107, #FF9800);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#text {
+    background: linear-gradient(90deg, #FFD700, #FFB800, #FF7A00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#contect {
+    background: linear-gradient(90deg, #FFD700, #FFB800, #FF7A00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
